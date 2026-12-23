@@ -23,7 +23,9 @@ Then visit <http://localhost:8788>.
 
 ## Deploy
 
-Deployments are handled by Cloudflare Pages.
+The Cloudflare Pages project `kontrakta-website` is connected to this GitHub repository. Pushing to `main` triggers a production deployment automatically, and other branches/PRs get preview deployments.
+
+Manual deployment from this directory:
 
 ```bash
 wrangler login
